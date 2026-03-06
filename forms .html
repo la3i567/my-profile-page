@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<br lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+<br>
+  <h2>student Registion form</h2>  
+   <form action="./success.html"method="post"
+   style="background-color: aqua;"
+</form>
+
+   <!-- Text-->
+    <label>full name:</label>
+    <Input
+    type="text"
+    name="fullname"
+    placeholder="enter your name"
+    required
+    />
+     <br /><br/>
+     <!--email-->
+     <label>email:</label>
+     <Input
+      type="email"
+      name="email"
+      placholder="enter your email"
+      required
+      />
+      <br/><br/>
+      <label>password</label>
+      <input
+       type="password"
+       name="password"
+       placholder="enter your password"
+       required
+       />
+       <br/><br/>
+       <!--ages-->
+       <label>ages:</label></br>
+       <input
+       type="number"
+       name="age"
+       placeholder="enter your age"
+       min="1"
+       max="100"
+       />
+       <br /><br />
+       <!--DOB-->
+       <label>Date of birth</label></br>
+       <input type="date"
+       name="dob"   /> <br /><br />
+       <!--Gender-->
+       <label>gender</label>
+       <input type="radio" name="gender" value="female"/>female
+       <input type="radio" name="gender" value="male"/>male
+       <br /><br />
+       <!--skill-->
+         <label>skill</label></br>
+       <input type="checkbox" name="skill" value="java"/>java
+     <input type="checkbox" name="skill" value="phython"/>phython 
+     <input type="checkbox" name="skill" value="javascript"/>javascript
+     <br /><br />
+      <!--select-->
+         <label>course</label></br>
+       <select name="course"></select>
+        <option value="">--select course--</option>
+        <option value="BCA">BCA</option>
+        <option value="BBA">BBA</option>
+        <option value="BBA">BCom</option>
+         <!--address-->
+       <label>address</label>
+       <textarea name="address" cols="30" rows="10"
+       placeholder="enter the address"></textarea>
+  </br><br/>
+  <!--button-->
+  <input type="submit" value="submit"
+   input type="reset" value="reset"
+     </body>
+</html>
